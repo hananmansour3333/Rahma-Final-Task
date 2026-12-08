@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+:root {
+  --navy: #17324d;
+  --blue: #2878a8;
+  --pale: #eaf4fa;
+  --ink: #263746;
+  --muted: #607487;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  background: #f5f8fb;
+  color: var(--ink);
+  line-height: 1.9;
+}
+.container { width: min(920px, 92%); margin: auto; }
+.hero {
+  background: linear-gradient(135deg, #17324d, #2878a8);
+  color: white;
+  padding: 54px 0 44px;
+}
+.eyebrow {
+  display: inline-block;
+  color: #d6edf9;
+  font-size: .92rem;
+  margin-bottom: 8px;
+}
+h1 { margin: 0 0 22px; font-size: clamp(1.8rem, 5vw, 2.7rem); line-height: 1.4; }
+.student-card {
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 14px;
+  padding: 12px 20px;
+  max-width: 690px;
+}
+.student-card p { margin: 4px 0; }
+.content-section {
+  background: var(--white);
+  margin: 24px auto;
+  padding: 26px clamp(18px, 4vw, 34px);
+  border-radius: 16px;
+  box-shadow: 0 5px 22px rgba(23,50,77,.06);
+}
+h2 {
+  color: var(--navy);
+  font-size: 1.45rem;
+  margin: 0 0 16px;
+  padding-right: 13px;
+  border-right: 5px solid var(--blue);
+}
+h3 { color: var(--blue); margin: 18px 0 6px; font-size: 1.12rem; }
+p { margin: 8px 0; }
+.cloud-figure { margin: 12px auto 0; text-align: center; }
+.cloud-figure img { width: min(100%, 520px); height: auto; }
+figcaption { color: var(--muted); font-size: .9rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 500px; text-align: center; }
+th, td { border: 1px solid #cbd9e3; padding: 11px 13px; }
+th { background: var(--navy); color: white; }
+tbody tr:nth-child(even) { background: var(--pale); }
+.benefits, .references ul { padding-right: 25px; }
+.benefits li { padding: 3px 0; }
+.references a { color: #176b9c; text-decoration: none; }
+.references a:hover { text-decoration: underline; }
+footer {
+  text-align: center;
+  background: #17324d;
+  color: white;
+  padding: 22px 12px;
+  margin-top: 35px;
+}
+footer p { margin: 0 0 10px; }
+button {
+  border: 0;
+  border-radius: 25px;
+  background: #d9eef9;
+  color: #17324d;
+  font: inherit;
+  font-weight: 700;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+button:hover { background: white; }
+@media (max-width: 600px) {
+  .hero { padding: 36px 0 30px; }
+  .content-section { margin: 15px auto; padding: 20px 16px; }
+  .student-card { overflow-wrap: anywhere; }
+}

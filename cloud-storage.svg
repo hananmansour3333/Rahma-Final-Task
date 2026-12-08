@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">التخزين السحابي ومشاركة الملفات</title>
+<desc id="desc">سحابة في المنتصف تتصل بأجهزة مختلفة وتمثل حفظ الملفات والوصول إليها عبر الإنترنت.</desc>
+<rect width="900" height="430" rx="28" fill="#eaf4fa"/>
+<g stroke="#2878a8" stroke-width="8" fill="none" stroke-linecap="round">
+  <path d="M450 205 V285 M250 205 L330 285 M650 205 L570 285"/>
+</g>
+<g fill="#ffffff" stroke="#2878a8" stroke-width="7">
+  <path d="M337 188c-34 0-61-25-61-57 0-29 22-53 52-57 15-42 55-70 101-70 52 0 95 36 105 84 37 2 66 30 66 65 0 38-31 68-70 68H337z"/>
+  <rect x="165" y="280" width="170" height="105" rx="13"/>
+  <rect x="365" y="280" width="170" height="105" rx="13"/>
+  <rect x="565" y="280" width="170" height="105" rx="13"/>
+</g>
+<g fill="#2878a8">
+  <path d="M425 111h50v44h-50z M416 111l34-28 34 28z"/>
+  <path d="M208 307h84v54h-84z M220 320h60v6h-60z M220 334h45v6h-45z"/>
+  <path d="M408 307h84v54h-84z M420 320h60v6h-60z M420 334h45v6h-45z"/>
+  <path d="M608 307h84v54h-84z M620 320h60v6h-60z M620 334h45v6h-45z"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#17324d" text-anchor="middle">
+  <text x="450" y="245">Cloud Storage</text>
+  <text x="250" y="414">Computer</text>
+  <text x="450" y="414">Internet</text>
+  <text x="650" y="414">Mobile</text>
+</g>
+</svg>
